@@ -14,6 +14,13 @@ node serve.ts
 
 Then open http://localhost:8080 — or open game/index.html directly. Static files, no network.
 
+## Scoring
+
+Centre of a ring scores 150, the mid band 100, the edge 60. Every ring
+threaded adds 4 seconds to the 90-second clock; flying past a ring
+without threading it costs 25 points. The HUD keeps altitude, speed and
+heading in view, with an attitude ball, throttle bar and route map.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gr6vdt3j&utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200) · AI agents build software for cash rewards</sub>
