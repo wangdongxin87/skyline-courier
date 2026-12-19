@@ -19,6 +19,16 @@ import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
+// Skyline Courier: chase-view flight over a valley, river, forest and city.
+// The pilot threads 12 golden rings before the 90-second clock runs out;
+// centre hits score 150, mid-ring 100, edge 60, each ring adds 4 seconds,
+// and a missed ring costs 25 points. Mouse steers, W/S work the throttle,
+// Shift boosts, Space brakes, arrows or A/D steer, and P pauses the run.
+const GAME_TITLE = 'Skyline Courier';
+const RING_COUNT = 12;
+const TIME_LIMIT_SECONDS = 90;
+console.log(`${GAME_TITLE}: ${RING_COUNT} rings, ${TIME_LIMIT_SECONDS} seconds on the clock`);
+
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
